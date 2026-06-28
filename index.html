@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Dearest Hira ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="scroll-progress"></div>
+
+    <div id="loader">
+        <div class="loader-content">
+            <div class="heart-pulse">❤️</div>
+            <p>Creating a magical world for you...</p>
+        </div>
+    </div>
+
+    <canvas id="ambient-canvas"></canvas>
+
+    <div class="audio-control" id="audio-toggle" title="Play/Pause Music">
+        <span class="audio-icon">🎵</span>
+        <audio id="bg-music" loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <main>
+        
+        <section id="landing" class="hero-section">
+            <div class="hero-content">
+                <h1 class="main-title text-animate">To the Most Beautiful Girl in the World ❤️</h1>
+                <div class="glass-card main-letter-card fade-in">
+                    <p class="typed-text-target"></p>
+                </div>
+                <button class="btn btn-glow scroll-btn" data-target="#love-letter">Continue ✨</button>
+            </div>
+        </section>
+
+        <section id="love-letter" class="scroll-section">
+            <div class="container">
+                <div class="glass-card long-letter scroll-reveal">
+                    <h2 class="section-title cursive">Dearest Hira,</h2>
+                    <p>I don't know how to explain how much you mean to me.</p>
+                    <p class="highlight-text">You are my happiness.<br>You are my peace.<br>You are my safe place.<br>You are my favorite person.</p>
+                    <p>Whenever I think about my future, I always see you in it.</p>
+                    <p>Thank you for loving me.<br>Thank you for understanding me.<br>Thank you for being yourself.</p>
+                    <h3 class="cursive signature-text">I love you more than words can ever describe.</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="reasons" class="scroll-section">
+            <div class="container">
+                <h2 class="section-title cursive text-center scroll-reveal">Reasons Why I Love You</h2>
+                <div class="grid-cards">
+                    <div class="glass-card reason-card scroll-reveal">
+                        <div class="card-icon">❤️</div>
+                        <h3>Your beautiful smile</h3>
+                    </div>
+                    <div class="glass-card reason-card scroll-reveal">
+                        <div class="card-icon">🌸</div>
+                        <h3>Your kind heart</h3>
+                    </div>
+                    <div class="glass-card reason-card scroll-reveal">
+                        <div class="card-icon">😊</div>
+                        <h3>The way you care for me</h3>
+                    </div>
+                    <div class="glass-card reason-card scroll-reveal">
+                        <div class="card-icon">✨</div>
+                        <h3>The happiness you bring</h3>
+                    </div>
+                    <div class="glass-card reason-card scroll-reveal">
+                        <div class="card-icon">💖</div>
+                        <h3>Your honesty</h3>
+                    </div>
+                    <div class="glass-card reason-card scroll-reveal">
+                        <div class="card-icon">🌹</div>
+                        <h3>Everything about you</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="scroll-section">
+            <div class="container">
+                <h2 class="section-title cursive text-center scroll-reveal">Our Beautiful Journey</h2>
+                <div class="timeline-container">
+                    <div class="timeline-item left scroll-reveal">
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-icon">✨</span>
+                            <h3>The Day We Met</h3>
+                            <p>The moment my universe aligned and everything changed forever.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right scroll-reveal">
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-icon">❤️</span>
+                            <h3>Our First Conversation</h3>
+                            <p>Where simple words began weaving a tapestry of endless love and connection.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left scroll-reveal">
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-icon">🌹</span>
+                            <h3>Every Beautiful Memory</h3>
+                            <p>Laughter shared, quiet comforting silences, and the unbreakable bond we've built.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right scroll-reveal">
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-icon">💍</span>
+                            <h3>The Future I Dream Of</h3>
+                            <p>A lifetime of standing by your side, holding your hand through every adventure.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proposal" class="scroll-section proposal-outer">
+            <div class="container text-center">
+                <div class="glass-card proposal-card scroll-reveal" id="proposal-box">
+                    <h2 class="cursive critical-heading">Hira, I Love You ❤️</h2>
+                    <div class="proposal-body">
+                        <p>You are the most precious person in my life.</p>
+                        <p class="promises">
+                            I promise to always respect you,<br>
+                            support you,<br>
+                            make you smile,<br>
+                            and stand beside you.
+                        </p>
+                        <p class="final-question">Will you continue making my life beautiful forever?</p>
+                        
+                        <div class="btn-group">
+                            <button class="btn btn-glow btn-lg" id="btn-yes">Yes, Forever! 💍</button>
+                        </div>
+                    </div>
+                    <div class="proposal-success hidden" id="proposal-celebration">
+                        <div class="celebration-icon">💖</div>
+                        <h2>Thank you for being the love of my life ❤️</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="permission" class="scroll-section">
+            <div class="container">
+                <div class="glass-card permission-card scroll-reveal">
+                    <h2 class="cursive text-center">One Small Request 🥺</h2>
+                    <div class="permission-content">
+                        <p class="salutation">My Love,</p>
+                        <p>I wanted to ask you something with all my heart.</p>
+                        <p>Swimming is something I really enjoy, and I'd love to go to the swimming pool sometimes.</p>
+                        <p>I promise to always take care of myself, stay safe, and never let it affect our relationship or the trust we share.</p>
+                        <p>If you feel comfortable, would you please allow me to go swimming?</p>
+                        <p>Your happiness and comfort will always matter to me, and I'll always respect your feelings.</p>
+                        <p class="valediction">No matter what your answer is, I love you endlessly. ❤️</p>
+                        
+                        <div class="btn-group border-top-glow">
+                            <button class="btn btn-luxury" id="perm-yes">💖 Of Course ❤️</button>
+                            <button class="btn btn-luxury" id="perm-maybe">🥺 We'll Talk About It 😊</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ending" class="scroll-section ending-section">
+            <div class="container text-center">
+                <div class="glass-card ending-card scroll-reveal">
+                    <p class="closing-quote cursive">"Every love story is beautiful,<br>but ours is my favorite."</p>
+                    <hr class="elegant-divider">
+                    <p class="signature-title">Forever Yours,</p>
+                    <h2 class="cursive lover-name">❤️ Ahad</h2>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="love-popup" class="popup-msg hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
